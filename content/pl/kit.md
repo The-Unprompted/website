@@ -1,7 +1,7 @@
 ---
 title: "Zestaw"
 description: "Znak do pobrania za darmo. Naklejki, plakaty, tapety, awatary."
-url: /kit.html
+url: /kit-pl.html
 priority: "0.6"
 ---
 

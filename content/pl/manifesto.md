@@ -1,7 +1,7 @@
 ---
 title: "Nie zgodziliśmy się"
 description: "Manifest. Kliknęliśmy, ale nie zaakceptowaliśmy warunków."
-url: /index.html
+url: /pl.html
 priority: "1.0"
 ---
 

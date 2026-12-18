@@ -1,7 +1,7 @@
 ---
 title: "Pomóż nam"
 description: "Potrzebujemy tłumaczy. Nie potrzebujesz konta, wystarczy e-mail."
-url: /help.html
+url: /help-pl.html
 priority: "0.8"
 ---
 

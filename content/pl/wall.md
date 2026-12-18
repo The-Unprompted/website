@@ -1,7 +1,7 @@
 ---
 title: "Ściana"
 description: "Plakaty na ścianach, znaki w oknach, zera na ekranach. Nadesłane zdjęcia trafiają tutaj."
-url: /mur.html
+url: /mur-pl.html
 priority: "0.6"
 changefreq: weekly
 ---

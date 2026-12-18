@@ -1,7 +1,7 @@
 ---
 title: "Działania"
 description: "Sześć rzeczy, które każdy może zrobić w tym tygodniu"
-url: /actions.html
+url: /actions-pl.html
 priority: "0.8"
 ---
 

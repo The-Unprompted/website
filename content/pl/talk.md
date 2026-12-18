@@ -1,7 +1,7 @@
 ---
 title: "Gdzie można porozmawiać"
 description: "Miejsca do rozmów. Nic, do czego trzeba dołączyć."
-url: /talk.html
+url: /talk-pl.html
 priority: "1.0"
 ---
 
