@@ -14,7 +14,7 @@ Oto sześć rzeczy, które możesz zrobić przed końcem tygodnia. Wszystkie są
 {{< item id="sign" title="Załóż coś ze znakiem" >}}
 Umieść ∅ w nazwie swojego profilu lub na zdjęciu profilowym. Na laptopie, telefonie, na samochodzie lub notesie.
 
-Awatary i tapety dostępne są w [zestawie](kit.html#screens).
+Awatary i tapety dostępne są w [zestawie](kit-pl.html#screens).
 
 I to już cała nasza sieć. Nie ma konta ani serwera, więc niczego nie można wyłączyć. Rozpoznajemy się po wyglądzie, niczym członkowie ruchu żółtych kamizelek.
 
@@ -55,7 +55,7 @@ Z poważaniem\
 {{< /item >}}
 
 {{< item id="posters" title="Powieś plakat" >}}
-Plakaty A3 dostępne są w [zestawie](kit.html#posters). Wydrukuj, zwiń i zabierz kilka ze sobą.
+Plakaty A3 dostępne są w [zestawie](kit-pl.html#posters). Wydrukuj, zwiń i zabierz kilka ze sobą.
 {{< /item >}}
 
 {{< item id="others" title="Poszukaj innych" >}}

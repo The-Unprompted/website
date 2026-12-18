@@ -11,7 +11,7 @@ Obecnie potrzebujemy tłumaczy. Stronę można przeczytać po angielsku, francus
 
 ## Przetłumacz
 
-Wybierz język, z którym dorastałeś/aś lub ten, który Cię otacza. Zacznij od [manifestu](index.html) - ta strona jest najważniejsza. Nawet jedna strona to dużo.
+Wybierz język, z którym dorastałeś/aś lub ten, który Cię otacza. Zacznij od [manifestu](pl.html) - ta strona jest najważniejsza. Nawet jedna strona to dużo.
 
 Aby dwie osoby nie pracowały nad jedną rzeczą, najpierw do nas napisz. Potem przetłumacz stronę samodzielnie, bez pomocy maszyn. Nie musisz tłumaczyć słowo w słowo. Ważne jest naturalne brzmienie.
 
@@ -20,8 +20,8 @@ Aby dwie osoby nie pracowały nad jedną rzeczą, najpierw do nas napisz. Potem 
 ## Co jeszcze można zrobić
 
 - Przeczytaj stronę i powiedz nam co jest nie tak: pomyłka, niezgrabne zdanie, stwierdzenie niepoparte źródłem.
-- Narysuj plakat albo naklejkę do [zestawu](kit.html).
-- Powieś gdzieś znak i wyślij zdjęcie na [ścianę](mur.html).
+- Narysuj plakat albo naklejkę do [zestawu](kit-pl.html).
+- Powieś gdzieś znak i wyślij zdjęcie na [ścianę](mur-pl.html).
 
 ## Jeśli korzystasz z GitHuba
 

@@ -59,18 +59,18 @@ Dziecięce pytanie, które komputer nazwałby nonsensem, może prowadzić do wa�
 
 My decydujemy, co chcemy zachować. Należy zacząć od czterech rzeczy.
 
-- **[Nalegaj na kontakt z człowiekiem](actions.html#person)** Zawsze, wszędzie, do skutku. Nasza cierpliwość to jedyny koszt, którego żaden arkusz w Excelu nie potrafi przeliczyć.
+- **[Nalegaj na kontakt z człowiekiem](actions-pl.html#person)** Zawsze, wszędzie, do skutku. Nasza cierpliwość to jedyny koszt, którego żaden arkusz w Excelu nie potrafi przeliczyć.
 - **Nazwij rzeczy po imieniu.** Gdy mówią "charakter stanowiska ulega zmianie", popraw: "maszyna zastępuje człowieka" - głośno, przy świadkach.
 - **Poproś o liczby.** Ilu ludzi, ile zaoszczędzono, na co przeznaczono pieniądze.
-- **[Poszukaj innych.](actions.html#others)** Stoją tuż obok i myślą, że są sami.
+- **[Poszukaj innych.](actions-pl.html#others)** Stoją tuż obok i myślą, że są sami.
 
-[Przeczytaj o naszej szóstce](actions.html)
+[Przeczytaj o naszej szóstce](actions-pl.html)
 
 Nie będziemy czekać aż jakaś organizacja nas zmobilizuje, albo aż nasi przywódcy oddadzą nam głos. Oto co znaczy Unprompted. Nie jesteśmy partią, firmą, nie próbujemy wymienić jednego zwierzchnictwa na inne.
 
 Naszym znakiem jest ∅ - przekreślone zero. Policzono nas, umieszczono w rankingu, porównano, zredukowano do liczb. Ktoś postawił zero przy naszych imionach. Przekreśliliśmy je. Nie dajemy przyzwolenia na sprowadzanie naszej wartości do tego, co produkujemy, co spożywamy, co mamy do zaoferowania.
 
-Nie potrzebujesz niczyjego pozwolenia na [noszenie tego znaku](actions.html#sign). Wystarczy, że przestaniesz uznawać za normalne to, co słusznie należy podawać nadal w wątpliwość.
+Nie potrzebujesz niczyjego pozwolenia na [noszenie tego znaku](actions-pl.html#sign). Wystarczy, że przestaniesz uznawać za normalne to, co słusznie należy podawać nadal w wątpliwość.
 
 Nie wiemy, jak świat będzie wyglądał za dwadzieścia lat. Wiemy jednak, jakiego nie chcemy: świata w którym ludzie przestają rozmawiać ze sobą, ponieważ wszystko może zostać zautomatyzowane. Świata, w którym wzruszamy ramionami wobec faktu, że nikogo nie można już pociągnąć do odpowiedzialności.
 
@@ -100,6 +100,6 @@ I dopóki będziemy ich bronić, nikt niczego nie podpisze w naszym imieniu.
 
 ---
 
-[Sześć rzeczy do zrobienia w tym tygodniu](actions.html)
+[Sześć rzeczy do zrobienia w tym tygodniu](actions-pl.html)
 
-[Pobierz nasz znak: plakaty, naklejki, awatary](kit.html)
+[Pobierz nasz znak: plakaty, naklejki, awatary](kit-pl.html)

@@ -26,7 +26,7 @@ Matrix to otwarty protokół, zarządzany przez fundację non-profit, a nie kome
 {{< item title="Adres" >}}
 [weare@theunprompted.org](mailto:weare@theunprompted.org)
 
-By wysłać zdjęcie ze znakiem, tłumaczenie, poprawkę, albo po prostu pokazać, że jesteś. Metadane zdjęć są usuwane zanim dotrą na [ścianę](mur.html).
+By wysłać zdjęcie ze znakiem, tłumaczenie, poprawkę, albo po prostu pokazać, że jesteś. Metadane zdjęć są usuwane zanim dotrą na [ścianę](mur-pl.html).
 {{< /item >}}
 
 {{< /list >}}
