@@ -43,8 +43,8 @@ Szanowni Państwo,
 
 Jestem Państwa klientem (numer referencyjny: ...........). Zwracam się do Państwa z prośbą o udzielenie następujących informacji, w formie pisemnej:
 
-1\. Kto w Państwa imieniu kieruje do mnie pisma, udziela mi odpowiedzi i podejmuje decyzje w mojej sprawie - człowiek czy zautomatyzowany system;\
-2\. W przypadku korzystania ze zautomatyzowanego systemu: czy treści generowane przez ten system są kontrolowane przez człowieka zanim je otrzymam, oraz w jaki sposób mogę skontaktować się z nadzorującą system osobą;\
+1\. Kto w Państwa imieniu kieruje do mnie pisma, udziela mi odpowiedzi i podejmuje decyzje w mojej sprawie - człowiek czy zautomatyzowany system.\
+2\. W przypadku korzystania ze zautomatyzowanego systemu: czy treści generowane przez ten system są kontrolowane przez człowieka zanim je otrzymam, oraz w jaki sposób mogę skontaktować się z nadzorującą system osobą.\
 3\. Czy jakakolwiek decyzja w mojej sprawie została podjęta za pomocą zautomatyzowanych środków. Artykuł 15. Unijnego Rozporządzenia o Ochronie Danych Osobowych przyznaje mi prawo dostępu do informacji o zautomatyzowanym podejmowaniu decyzji oraz do istotnych informacji o zasadach ich podejmowania.
 
 Zgodnie z Art. 12. RODO, oczekuję udzielenia odpowiedzi najpóźniej w terminie jednego miesiąca od otrzymania niniejszego żądania.
