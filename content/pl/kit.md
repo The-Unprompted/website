@@ -7,7 +7,7 @@ priority: "0.6"
 
 # Weź znak
 
-Przekreślone zero. Nie ma go w żadnym języku. By je narysować, wystarczą dwie linie. Wydrukuj je, umieść je na swoich rzeczach, przekoloruj, ulepsz, popsuj. Jest niczyje.
+Przekreślone zero. Nie ma go w żadnym języku. By je narysować, wystarczą dwie linie. Wydrukuj je, umieść na swoich rzeczach, przekoloruj, popraw, popsuj. Jest niczyje.
 
 ## Naklejki
 
