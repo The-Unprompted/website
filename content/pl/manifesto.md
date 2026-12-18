@@ -11,11 +11,11 @@ priority: "1.0"
 Charlie Chaplin, 1940
 {.epigraph}
 
-Nauczyliśmy się budować maszyny, które robią niemal wszystko, o co poprosimy. Nauczyliśmy je mówić, czytać, rozpoznawać nasze twarze i naśladować nasz głos. Podarowaliśmy im nasze wspomnienia, wiedzę, nasze najbardziej intymne myśli.
+Nauczyliśmy się budować maszyny, które mogą zrobić niemal wszystko, o co poprosimy. Nauczyliśmy je mówić, pisać, rozpoznawać nasze twarze i naśladować nasz głos. Podarowaliśmy im nasze wspomnienia, wiedzę, nawet nasze najbardziej intymne myśli.
 
 Chcieliśmy upodobnić maszyny do nas. Zapomnieliśmy zadać sobie pytanie, co zrobimy z ludźmi, których zastąpią.
 
-Możemy porozmawiać z maszyną o każdej godzinie dnia i nocy, a jednak coraz trudniej jest znaleźć kogoś, kto odpowie nam, gdy naprawdę tego potrzebujemy. Wynaleźliśmy narzędzia by zaoszczędzić czas, a i tak nie mamy go dla siebie nawzajem.
+Możemy porozmawiać z maszyną o każdej porze dnia i nocy, a jednak coraz trudniej jest znaleźć kogoś, kto odpowie nam, gdy naprawdę tego potrzebujemy. Wynaleźliśmy narzędzia by zaoszczędzić czas, a i tak nie mamy go dla siebie nawzajem.
 
 Nie taki postęp mieliśmy na myśli.
 
@@ -29,11 +29,11 @@ Kto zdecydował, że współpraca z żywymi ludźmi stała się zbędnym wydatki
 
 Kto zdecydował, że mężczyznę lub kobietę można zastąpić, ponieważ maszyna jest tańsza?
 
-> Nie spytano nas o zdanie. Wyceniono nas.
+> Nie spytano nas o zdanie. Zostaliśmy wycenieni.
 
 Za liczbami są życia, rodziny, lata doświadczenia. Mężczyźni i kobiety, którzy pracowali, uczyli się, przekazali dorobek innym i zbudowali coś wartościowego. Zasługują na lepszy los niż bezduszne powiadomienie z informacją, że ich stanowisko pracy już nie istnieje.
 
-Zawód nie jest tylko funkcją, którą można zmienić. To miejsce w społeczeństwie.
+Zawód nie jest tylko funkcją, którą można zmienić. To także miejsce w społeczeństwie.
 
 A kiedy maszyna popełni błąd, kiedy zapis jest przekłamany, a decyzja niesprawiedliwa, ktoś musi za to odpowiedzieć. Społeczeństwo nie może funkcjonować w oparciu o decyzje, za które nikt nie odpowiada. Potrzebujemy ludzi - ludzi, którzy potrafią słuchać, zrozumieć, ludzi mających wątpliwości i czasem mówiących "nie".
 
@@ -45,7 +45,7 @@ Prawo europejskie mówi: zgoda musi być dobrowolna i świadoma, a jej wycofanie
 
 Odzyskanie kontroli nad naszymi danymi to nie przywilej. To kwestia wolności i godności ludzkiej. Ta wolność nie kończy się na granicy ekranu - kraj, który całkowicie zależny jest od serwerów, pozostających poza jego kontrolą, powinien zadać sobie pytanie, jak niepodległy jest w istocie.
 
-Za wspomnianymi serwerami stoi także koszt, o którym nikt nam nie mówi. Żąda się od nas sortowania śmieci, skracania czasu spędzonego pod prysznicem czy w samolocie, wpaja nam się winę za włączanie ogrzewania. W tym samym czasie wznoszone są centra danych wielkości całych miast, które pochłaniają wodę i ogrzewanie na skalę z jaką nie może konkurować żadne gospodarstwo domowe - wszystko po to, by odpowiadać na pytania, których nikt nie zadał. Nasze tempo zużycia zasobów jest skrupulatnie mierzone i zawsze ponosimy za nie winę. Obciążenia spowodowane przez centra danych nazywane są zaś infrastrukturą i nie podlegają tym samym standardom oceniania. Albo zmiana klimatu jest kryzysem dla wszystkich, albo dla nikogo.
+Za wspomnianymi serwerami stoi także koszt, o którym nikt nam nie mówi. Żąda się od nas sortowania śmieci, skracania czasu spędzonego pod prysznicem czy w samolocie, wpaja nam się winę za włączanie ogrzewania. W tym samym czasie wznoszone są centra danych wielkości całych miast, które pochłaniają wodę i ogrzewanie na skalę z jaką nie może konkurować żadne gospodarstwo domowe - wszystko po to, by odpowiadać na pytania, których nikt nie zadał. Nasze tempo zużycia zasobów jest skrupulatnie mierzone i zawsze ponosimy za nie winę. Obciążenia spowodowane przez centra danych nazywane są zaś infrastrukturą i nie podlegają tym samym standardom oceniania. Albo zmiana klimatu jest kryzysem dotyczącym wszystkich, albo nikogo.
 
 Nie powinno nas to dziwić. Ostrzegano nas przez niemal sto lat. Huxley pisał o tym w swojej powieści *Nowy Wspaniały Świat* (1932). Uprzedzał nas Chaplin, jako robotnik wciągnięty w koła zębate w filmie *Dzisiejsze Czasy* (1949). Znany jest Orwell i jego *Rok 1984* (1949). Wskazujemy tych twórców dzieciom w szkołach jako przestrogę. A jednak nigdy wcześniej nakreślona przez nich rzeczywistość nie zdawała się tak bliska. Architekci współczesnych technologii również znają te dzieła. Pieczołowicie sporządzili z nich notatki.
 
@@ -66,11 +66,11 @@ My decydujemy, co chcemy zachować. Należy zacząć od czterech rzeczy.
 
 [Przeczytaj o naszej szóstce](actions.html)
 
-Nie będziemy czekać aż jakaś organizacja nas zmobilizuje albo nasi przywódcy oddadzą nam głos. Oto co znaczy Unprompted. Nie jesteśmy partią, firmą, nie próbujemy wymienić jednego zwierzchnictwa na inne.
+Nie będziemy czekać aż jakaś organizacja nas zmobilizuje, albo aż nasi przywódcy oddadzą nam głos. Oto co znaczy Unprompted. Nie jesteśmy partią, firmą, nie próbujemy wymienić jednego zwierzchnictwa na inne.
 
 Naszym znakiem jest ∅ - przekreślone zero. Policzono nas, umieszczono w rankingu, porównano, zredukowano do liczb. Ktoś postawił zero przy naszych imionach. Przekreśliliśmy je. Nie dajemy przyzwolenia na sprowadzanie naszej wartości do tego, co produkujemy, co spożywamy, co mamy do zaoferowania.
 
-Nie potrzebujesz niczyjego pozwolenia na [noszenie tego znaku](actions.html#sign). Wystarczy, że przestaniesz uznawać za normalne to, co słusznie należy podawać w wątpliwość.
+Nie potrzebujesz niczyjego pozwolenia na [noszenie tego znaku](actions.html#sign). Wystarczy, że przestaniesz uznawać za normalne to, co słusznie należy podawać nadal w wątpliwość.
 
 Nie wiemy, jak świat będzie wyglądał za dwadzieścia lat. Wiemy jednak, jakiego nie chcemy: świata w którym ludzie przestają rozmawiać ze sobą, ponieważ wszystko może zostać zautomatyzowane. Świata, w którym wzruszamy ramionami wobec faktu, że nikogo nie można już pociągnąć do odpowiedzialności.
 
