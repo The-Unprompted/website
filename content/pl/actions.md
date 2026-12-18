@@ -16,15 +16,15 @@ Umieść ∅ w nazwie swojego profilu lub na zdjęciu profilowym. Na laptopie, t
 
 Awatary i tapety dostępne są w [zestawie](kit-pl.html#screens).
 
-I to już cała nasza sieć. Nie ma konta ani serwera, więc niczego nie można wyłączyć. Rozpoznajemy się po wyglądzie, niczym członkowie ruchu żółtych kamizelek.
+I to już cała sieć naszej społeczności. Nie ma konta ani serwera, więc niczego nie można wyłączyć. Rozpoznajemy się po wyglądzie, niczym członkowie ruchu żółtych kamizelek.
 
-Pokaż znak także na platformach, którym mówimy nie. Już na nich jesteś, a sam znak wystarczy.
+Pokaż znak także na platformach, którym mówimy nie. Już na nich jesteś, a wystarczy sam znak.
 {{< /item >}}
 
-{{< item title="Ujawnij to, co przemyka się ukradkiem" >}}
+{{< item title="Ujawnij to, co przemyka ukradkiem" >}}
 Kiedy wygenerowana treść przedstawiana jest nieszczerze jako dzieło człowieka, odpowiedz znakiem. Tylko znakiem, niczym więcej. Bez potępiania, bez wyzwisk.
 
-Prosisz o oznaczenie, podobne do tych dotyczących składników na produktach żywieniowych.
+Prosisz o oznaczenie, podobne do tych dotyczących składników na produktach spożywczych.
 {{< /item >}}
 
 {{< item id="person" title="Nalegaj na kontakt z człowiekiem" >}}
