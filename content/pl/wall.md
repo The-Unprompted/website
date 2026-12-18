@@ -18,7 +18,7 @@ Nic jeszcze nie ma. Wydrukuj plakat, umieść go gdzieś, zrób zdjęcie i prze�
 
 ## Wyślij zdjęcie
 
-Jedno zdjęcie, nazwa miasta i coś od siebie, jeśli chcesz. Przed publikacją usuwany dane o lokalizacji, czasie, parametrach aparatu fotograficznego, a także Twój e-mail.
+Jedno zdjęcie, nazwa miasta i coś od siebie, jeśli chcesz. Przed publikacją usuwany z pliku dane o lokalizacji, czasie, parametrach aparatu fotograficznego, a także Twój e-mail.
 
 [weare@theunprompted.org](mailto:weare@theunprompted.org)
 
