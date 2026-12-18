@@ -19,7 +19,7 @@ Aby dwie osoby nie pracowały nad jedną rzeczą, najpierw do nas napisz. Potem 
 
 ## Co jeszcze można zrobić
 
-- Przeczytaj stronę i powiedz nam co jest nie tak: pomyłka, niezgrabne zdanie, stwierdzenie niepoparte źródłem.
+- Przeczytaj stronę i powiedz nam co jest nie tak: wskaż pomyłki, niezgrabne zdania, stwierdzenia niepoparte źródłami.
 - Narysuj plakat albo naklejkę do [zestawu](kit-pl.html).
 - Powieś gdzieś znak i wyślij zdjęcie na [ścianę](mur-pl.html).
 
