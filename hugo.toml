@@ -8,7 +8,7 @@ disableKinds = ["home", "section", "taxonomy", "term", "rss", "404"]
 # English is the reference: a page or a string missing in another language
 # falls back to it. Order here is the order of the language switcher.
 [params]
-languages = ["en", "fr"]
+languages = ["en", "fr", "pl"]
 
 # Keep the words exactly as written: no automatic quotes or dashes.
 [markup.goldmark.extensions]
