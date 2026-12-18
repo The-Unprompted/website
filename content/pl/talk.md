@@ -7,7 +7,7 @@ priority: "1.0"
 
 # Gdzie można porozmawiać
 
-Nadal nie trzeba nigdzie dołączać. To po prostu pokoje, gdzie można rozmawiać. Zostań jak długo zechcesz. Nikt tego nie sprawdza.
+Nadal nie trzeba nigdzie dołączać. To po prostu lista pokojów do rozmowy. Zostań jak długo zechcesz. Nikt tego nie sprawdza.
 
 {{< list >}}
 
@@ -26,9 +26,9 @@ Matrix to otwarty protokół, zarządzany przez fundację non-profit, a nie kome
 {{< item title="Adres" >}}
 [weare@theunprompted.org](mailto:weare@theunprompted.org)
 
-By wysłać zdjęcie ze znakiem, tłumaczenie, poprawkę, albo po prostu pokazać, że jesteś. Metadane zdjęć są usuwane zanim dotrą na [ścianę](mur-pl.html).
+By wysłać zdjęcie ze znakiem, tłumaczenie, poprawkę, albo po prostu pokazać, że jesteś. Metadane fotografii są usuwane zanim trafią na [ścianę](mur-pl.html).
 {{< /item >}}
 
 {{< /list >}}
 
-Każde z tych miejsc może zostać jutro wyłączone. Znak ∅ na odpowiednio dużej liczbie profili przetrwa, a to znaczy więcej od powyższych mediów.
+Każde z tych miejsc może zostać jutro wyłączone. Znak ∅ na odpowiednio dużej liczbie profili przetrwa, a to znaczy więcej od nich.
