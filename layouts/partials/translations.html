@@ -1,0 +1,10 @@
+{{- /* Every language this page exists in, in the order of hugo.toml:
+     a list of (lang, page, strings). A page not yet translated is left out. */ -}}
+{{- $key := .File.ContentBaseName -}}
+{{- $out := slice -}}
+{{- range site.Params.languages -}}
+{{- with site.GetPage (printf "/%s/%s" . $key) -}}
+{{- $out = $out | append (dict "lang" .Section "page" . "strings" (partial "strings.html" .Section)) -}}
+{{- end -}}
+{{- end -}}
+{{- return $out -}}

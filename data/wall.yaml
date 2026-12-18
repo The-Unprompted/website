@@ -1,0 +1,8 @@
+# Photos on the wall, newest first. Files go in static/wall/, only after
+# scripts/clean_photo.py has removed their metadata.
+# - file: example.jpg
+#   town: Lyon
+#   date: 2027-01
+#   en: A shop window.
+#   fr: Une vitrine.
+photos: []

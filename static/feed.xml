@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="mul">
+
+  <title>The Unprompted ∅</title>
+  <subtitle>We did not agree. On n'a rien signé.</subtitle>
+  <link href="https://theunprompted.org/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://theunprompted.org/" rel="alternate" type="text/html"/>
+  <id>https://theunprompted.org/</id>
+  <updated>2026-12-18T12:00:00Z</updated>
+  <icon>https://theunprompted.org/kit/favicon-64.png</icon>
+  <rights>No permission required. Aucune autorisation requise.</rights>
+
+  <author>
+    <name>The Unprompted</name>
+    <uri>https://theunprompted.org/</uri>
+  </author>
+
+  <entry>
+    <title>The manifesto</title>
+    <link href="https://theunprompted.org/index.html" rel="alternate" type="text/html"/>
+    <id>tag:theunprompted.org,2026:manifesto-en</id>
+    <published>2026-12-03T10:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <summary type="text">Nobody asked us. They priced us. We clicked, but we never agreed.</summary>
+  </entry>
+
+  <entry>
+    <title>Le manifeste</title>
+    <link href="https://theunprompted.org/fr.html" rel="alternate" type="text/html"/>
+    <id>tag:theunprompted.org,2026:manifesto-fr</id>
+    <published>2026-12-03T10:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <summary type="text">On ne nous a pas consultés. On nous a chiffrés. Nous avons cliqué, mais nous n'avons jamais accepté.</summary>
+  </entry>
+
+  <entry>
+    <title>What to do ∅ Ce qu'il y a à faire</title>
+    <link href="https://theunprompted.org/actions.html" rel="alternate" type="text/html"/>
+    <id>tag:theunprompted.org,2026:actions</id>
+    <published>2026-12-03T10:00:00Z</published>
+    <updated>2026-12-03T10:00:00Z</updated>
+    <summary type="text">Six things to do this week, including a letter ready to copy. Six gestes à faire cette semaine, dont une lettre prête à recopier.</summary>
+  </entry>
+
+  <entry>
+    <title>The sign, free to take ∅ Le signe, à prendre</title>
+    <link href="https://theunprompted.org/kit.html" rel="alternate" type="text/html"/>
+    <id>tag:theunprompted.org,2026:kit</id>
+    <published>2026-12-03T10:00:00Z</published>
+    <updated>2026-12-03T10:00:00Z</updated>
+    <summary type="text">Stickers, posters, wallpapers, free to take. Autocollants, affiches, fonds d'écran, libres de droits.</summary>
+  </entry>
+
+</feed>

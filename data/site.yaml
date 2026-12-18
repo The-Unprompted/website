@@ -1,0 +1,26 @@
+en:
+  locale: en_GB
+  flag: 🇬🇧
+  name: English
+  language: Language
+  closing: "They wrote a zero beside your name. We struck it out."
+  sign: A zero, struck through
+  wanted: Translators wanted
+  nav: {manifesto: Manifesto, actions: Actions, kit: Kit, wall: Wall, talk: Talk, help: Help us}
+  footer:
+    - This page doesn’t track you and runs no scripts.
+    - Copy it, print it, read it aloud. You don’t need anyone’s permission.
+    - 'Follow without signing up anywhere: <a href="feed.xml">Atom feed</a>. Talk: <a href="https://matrix.to/#/%23theunprompted%3Amatrix.org" rel="noopener">#theunprompted:matrix.org</a>.'
+fr:
+  locale: fr_FR
+  flag: 🇫🇷
+  name: Français
+  language: Langue
+  closing: "Ils ont écrit un zéro en face de votre nom. Nous l’avons barré."
+  sign: Un zéro, barré
+  wanted: On cherche des traducteurs
+  nav: {manifesto: Manifeste, actions: Actions, kit: Kit, wall: Mur, talk: Parler, help: Aider}
+  footer:
+    - Cette page ne vous piste pas et n’exécute aucun script.
+    - "Copiez-la, imprimez-la, lisez-la à voix haute : vous n’avez besoin de la permission de personne."
+    - 'Suivre sans s’inscrire nulle part : <a href="feed.xml">flux Atom</a>. Se parler : <a href="https://matrix.to/#/%23theunprompted%3Amatrix.org" rel="noopener">#theunprompted:matrix.org</a>.'

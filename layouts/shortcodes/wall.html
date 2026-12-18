@@ -1,0 +1,8 @@
+{{- $lang := .Page.Section -}}
+{{- with hugo.Data.wall.photos -}}
+<ul class="k">
+{{ range . }}{{ $caption := index . $lang | default (index . "en") }}<li><img src="wall/{{ .file }}" alt="{{ $caption }}" loading="lazy"><b>{{ .town }}</b><br>{{ .date }}{{ with $caption }}<br>{{ . }}{{ end }}</li>
+{{ end }}</ul>
+{{- else -}}
+{{ .Inner | .Page.RenderString (dict "display" "block") }}
+{{- end -}}

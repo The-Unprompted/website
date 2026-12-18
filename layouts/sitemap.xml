@@ -1,0 +1,6 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{{- range site.RegularPages }}
+  <url><loc>{{ partial "canonical.html" . }}</loc><changefreq>{{ .Params.changefreq | default "monthly" }}</changefreq><priority>{{ .Params.priority }}</priority></url>
+{{- end }}
+</urlset>

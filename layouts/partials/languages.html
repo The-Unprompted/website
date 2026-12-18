@@ -1,0 +1,16 @@
+{{- /* The language switcher. One other language: its flag, as a link.
+     More: the current flag opens the list of languages, by name. No script. */ -}}
+{{- $lang := .lang -}}
+{{- $others := where .translations "lang" "ne" $lang -}}
+{{- if eq (len $others) 1 -}}
+{{- with index $others 0 -}}
+<a href="{{ partial "href.html" .page }}" hreflang="{{ .lang }}" lang="{{ .lang }}" aria-label="{{ .strings.name }}" title="{{ .strings.name }}">{{ .strings.flag }}</a>
+{{ end -}}
+{{- else if $others -}}
+<details class="lang">
+<summary aria-label="{{ .strings.language }}" title="{{ .strings.language }}">{{ .strings.flag }}</summary>
+<ul>
+{{ range .translations }}<li lang="{{ .lang }}">{{ if eq .lang $lang }}<b>{{ .strings.flag }} {{ .strings.name }}</b>{{ else }}<a href="{{ partial "href.html" .page }}" hreflang="{{ .lang }}">{{ .strings.flag }} {{ .strings.name }}</a>{{ end }}</li>
+{{ end }}</ul>
+</details>
+{{ end -}}

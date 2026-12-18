@@ -1,0 +1,24 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      HUGO: 0.172.2
+      HUGO_SHA256: 9e542ee24e42906d7db4230a51e95ef458f13f4ab0873f6b2be97f85956c7144
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Hugo
+        run: |
+          curl -fsSLo /tmp/hugo.deb "https://github.com/gohugoio/hugo/releases/download/v${HUGO}/hugo_${HUGO}_linux-amd64.deb"
+          echo "${HUGO_SHA256}  /tmp/hugo.deb" | sha256sum -c
+          sudo dpkg -i /tmp/hugo.deb
+      - run: hugo --panicOnWarning
+      - run: python3 scripts/check.py

@@ -1,0 +1,1 @@
+{{- $p := strings.TrimPrefix "/" .RelPermalink -}}{{- return (cond (eq $p "") "index.html" $p) -}}

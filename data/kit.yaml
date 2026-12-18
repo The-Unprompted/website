@@ -1,0 +1,60 @@
+# Files offered on the kit page. The files themselves are in static/kit/.
+
+sheet:
+  - file: "kit/planche-autocollants-A4.png"
+    en: {name: "Sticker sheet, A4", info: "24 up, 40 mm, PNG 300dpi, 168 kB", alt: "Sheet of twenty-four stickers"}
+    fr: {name: "Planche A4", info: "24 par feuille, 40 mm, PNG 300dpi, 168 ko", alt: "Planche de vingt-quatre autocollants"}
+
+stickers:
+  - file: "kit/sticker-blanc-1000.png"
+    en: {name: "White", info: "PNG 1000, 35 kB", alt: "White sticker"}
+    fr: {name: "Blanc", info: "PNG 1000, 35 ko", alt: "Autocollant blanc"}
+  - file: "kit/sticker-orange-1000.png"
+    en: {name: "Orange", info: "PNG 1000, 30 kB", alt: "Orange sticker"}
+    fr: {name: "Orange", info: "PNG 1000, 30 ko", alt: "Autocollant orange"}
+  - file: "kit/sticker-transparent-1000.png"
+    en: {name: "Transparent", info: "PNG 1000, 31 kB", alt: "Sticker on a transparent background"}
+    fr: {name: "Transparent", info: "PNG 1000, 31 ko", alt: "Autocollant sur fond transparent"}
+  - file: "kit/sticker-mono-1000.png"
+    en: {name: "Black only", info: "For photocopiers, 35 kB", alt: "Black-only sticker"}
+    fr: {name: "Noir seul", info: "Pour photocopie, 35 ko", alt: "Autocollant noir seul"}
+
+posters:
+  - en: {name: "White", info: "A3 300dpi, 166 kB", alt: "White A3 poster", file: "kit/affiche-A3-blanche-en.png"}
+    fr: {name: "Blanche", info: "A3 300dpi, 164 ko", alt: "Affiche A3 blanche", file: "kit/affiche-A3-blanche-fr.png"}
+  - en: {name: "Orange", info: "A3 300dpi, 146 kB", alt: "Orange A3 poster", file: "kit/affiche-A3-orange-en.png"}
+    fr: {name: "Orange", info: "A3 300dpi, 145 ko", alt: "Affiche A3 orange", file: "kit/affiche-A3-orange-fr.png"}
+  - en: {name: "Dark", info: "A3 300dpi, 163 kB", alt: "Dark A3 poster", file: "kit/affiche-A3-sombre-en.png"}
+    fr: {name: "Sombre", info: "A3 300dpi, 161 ko", alt: "Affiche A3 sombre", file: "kit/affiche-A3-sombre-fr.png"}
+
+phone:
+  - file: "kit/fond-mobile-1170x2532.png"
+    en: {name: "Phone", info: "1170×2532, 34 kB", alt: "Phone wallpaper"}
+    fr: {name: "Téléphone", info: "1170×2532, 34 ko", alt: "Fond d’écran téléphone"}
+  - file: "kit/fond-mobile-sombre-1170x2532.png"
+    en: {name: "Phone, dark", info: "1170×2532, 34 kB", alt: "Dark phone wallpaper"}
+    fr: {name: "Téléphone, sombre", info: "1170×2532, 34 ko", alt: "Fond d’écran téléphone, sombre"}
+  - file: "kit/avatar-512.png"
+    en: {name: "Avatar", info: "512×512, 21 kB", alt: "Avatar"}
+    fr: {name: "Avatar", info: "512×512, 21 ko", alt: "Avatar"}
+  - file: "kit/avatar-sombre-512.png"
+    en: {name: "Avatar, dark", info: "512×512, 21 kB", alt: "Dark avatar"}
+    fr: {name: "Avatar, sombre", info: "512×512, 21 ko", alt: "Avatar sombre"}
+
+desktop:
+  - file: "kit/fond-bureau-2560x1440.png"
+    en: {name: "Desktop", info: "2560×1440, 43 kB", alt: "Desktop wallpaper"}
+    fr: {name: "Bureau", info: "2560×1440, 43 ko", alt: "Fond d’écran ordinateur"}
+  - file: "kit/fond-bureau-sombre-2560x1440.png"
+    en: {name: "Desktop, dark", info: "2560×1440, 42 kB", alt: "Dark desktop wallpaper"}
+    fr: {name: "Bureau, sombre", info: "2560×1440, 42 ko", alt: "Fond d’écran ordinateur, sombre"}
+
+source:
+  - sign: true
+    file: "zero.svg"
+    en: {name: "Vector", info: "SVG, 299 bytes"}
+    fr: {name: "Vectoriel", info: "SVG, 299 octets"}
+  - thumb: "kit/favicon-64.png"
+    file: "kit/favicon-64.png"
+    en: {name: "Favicon", info: "64×64, 2 kB", alt: "Favicon"}
+    fr: {name: "Favicon", info: "64×64, 2 ko", alt: "Favicon"}

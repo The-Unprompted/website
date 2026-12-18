@@ -1,0 +1,4 @@
+{{- /* (slice lang name): that page in that language, or in English if not translated yet. */ -}}
+{{- $lang := index . 0 -}}{{- $name := index . 1 -}}
+{{- $p := site.GetPage (printf "/%s/%s" $lang $name) | default (site.GetPage (printf "/en/%s" $name)) -}}
+{{- return $p -}}

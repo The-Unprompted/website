@@ -1,0 +1,7 @@
+# The strip at the top of every page asking for translators.
+# One line per language the site doesn't have yet; remove a line once that language is live.
+# The site's own languages take their line from "wanted" in site.yaml.
+- {lang: es, text: Se buscan traductores}
+- {lang: pt, text: Procuram-se tradutores}
+- {lang: de, text: Übersetzer gesucht}
+- {lang: it, text: Cercasi traduttori}

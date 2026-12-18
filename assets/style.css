@@ -1,0 +1,38 @@
+html{overflow-x:clip;font:17px/1.55 Georgia,"Times New Roman",serif;color:#111;background:#fff;-webkit-text-size-adjust:100%}
+body{max-width:34em;margin:0 auto;padding:2rem 1.25rem 4rem}
+a{color:#111}
+h1{font-size:clamp(2.5rem,10vw,3.6rem);font-weight:bold;line-height:1.05;letter-spacing:-.025em;text-wrap:balance;margin:0 0 1.5rem}
+.epigraph{font-size:.85rem;margin-bottom:2.5rem}
+h2{font-size:1rem;margin:2.5rem 0 .5rem}
+p,li{margin:0 0 1rem}
+header{display:flex;align-items:center;gap:1.25rem;margin:0 0 3.5rem}
+.logo{flex:none;width:3rem;color:#111}
+nav a,nav b{margin-right:1rem;display:inline-block;padding:.3rem 0}
+/* language list, from three languages on: opens below the menu, in the flow */
+.lang{display:inline}
+.lang summary{display:inline-block;padding:.3rem 0;cursor:pointer;list-style:none}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after{content:" ▾";font-size:.7em}
+.lang ul{list-style:none;padding:.4rem 0 0;margin:0;display:flex;flex-wrap:wrap;column-gap:1rem}
+.lang li{margin:0}
+blockquote{margin:2.5rem 0;font-size:1.75rem;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+blockquote p{margin:0}
+/* the one block of orange: the shadow carries it to both edges of the window.
+   .wanted is a thin strip of it at the top, asking for translators */
+/* one line, as wide as the window; on a narrow screen it scrolls sideways.
+   The auto margins centre it without hiding its start when it overflows */
+.wanted{display:flex;column-gap:1.2rem;white-space:nowrap;overflow-x:auto;scrollbar-width:none;margin:-2rem calc(50% - 50vw) 2rem;padding:.4rem 1rem;font-size:.8rem;text-decoration:none;color:#111;background:#ff6200}
+.wanted::-webkit-scrollbar{display:none}
+.wanted span:first-child{margin-left:auto}.wanted span:last-child{margin-right:auto}
+.signature{text-align:center}
+.flag{margin:4rem 0 3rem;padding:3.5rem 0;font-size:2rem;font-weight:bold;background:#ff6200;box-shadow:0 0 0 100vmax #ff6200;clip-path:inset(0 -100vmax)}
+ol,ul{padding-left:1.4rem}
+ol li{margin-bottom:1.6rem}
+img,svg{max-width:100%;height:auto;display:block}
+hr{border:0;border-top:1px solid #ddd;margin:2.5rem 0}
+footer{margin-top:3rem;font-size:.85rem;color:#666}
+.k{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(8rem,1fr));gap:1.2rem}
+.k li{margin:0;font-size:.85rem}
+.k a{text-decoration:none}
+.k img,.k svg{margin-bottom:.4rem;background:#f4f3f1;outline:1px solid #ddd}
+@media print{nav,footer,.wanted{display:none}.flag{padding:0;background:none;box-shadow:none}body{max-width:none}}

@@ -1,0 +1,1 @@
+{{- $h := partial "href.html" . -}}{{- return (printf "https://theunprompted.org/%s" (cond (eq $h "index.html") "" $h)) -}}

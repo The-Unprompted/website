@@ -1,0 +1,23 @@
+baseURL = "https://theunprompted.org/"
+title = "The Unprompted"
+locale = "en"
+uglyURLs = true
+disableKinds = ["home", "section", "taxonomy", "term", "rss", "404"]
+
+# Each language is a folder in content/ plus an entry in data/site.yaml.
+# English is the reference: a page or a string missing in another language
+# falls back to it. Order here is the order of the language switcher.
+[params]
+languages = ["en", "fr"]
+
+# Keep the words exactly as written: no automatic quotes or dashes.
+[markup.goldmark.extensions]
+typographer = false
+[markup.goldmark.parser]
+autoHeadingID = false
+# allows {.name} under a paragraph or quote, see manifesto.md
+[markup.goldmark.parser.attribute]
+block = true
+# Needed by the shortcodes. Pages are checked by scripts/check.py.
+[markup.goldmark.renderer]
+unsafe = true

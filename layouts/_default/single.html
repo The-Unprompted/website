@@ -1,0 +1,61 @@
+{{- $lang := .Section -}}
+{{- $s := partial "strings.html" $lang -}}
+{{- $key := .File.ContentBaseName -}}
+{{- $translations := partial "translations.html" . -}}
+{{- $title := printf "%s ∅ The Unprompted" .Title -}}
+<!DOCTYPE html>
+<html lang="{{ $lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ .Description }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Unprompted">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ .Description }}">
+<meta property="og:url" content="{{ partial "canonical.html" . }}">
+<meta property="og:image" content="https://theunprompted.org/kit/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ $s.sign }}">
+<meta property="og:locale" content="{{ $s.locale }}">
+{{ range $translations }}{{ if ne .lang $lang }}<meta property="og:locale:alternate" content="{{ .strings.locale }}">
+{{ end }}{{ end -}}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+{{ range $translations }}<link rel="alternate" hreflang="{{ .lang }}" href="{{ partial "canonical.html" .page }}">
+{{ end -}}
+{{ range first 1 $translations }}<link rel="alternate" hreflang="x-default" href="{{ partial "canonical.html" .page }}">
+{{ end -}}
+<link rel="alternate" type="application/atom+xml" title="The Unprompted" href="feed.xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+{{ (resources.Get "style.css").Content | safeCSS }}</style>
+</head>
+<body>
+
+{{ if ne $key "help" }}<a class="wanted" href="{{ partial "href.html" (partial "page.html" (slice $lang "help")) }}"><span>{{ $s.wanted }}</span>
+{{ range hugo.Data.wanted }}<span lang="{{ .lang }}">{{ .text }}</span>
+{{ end }}<span aria-hidden="true">→</span></a>{{ end }}
+
+<header>
+<a class="logo" href="{{ partial "href.html" (partial "page.html" (slice $lang "manifesto")) }}" aria-label="The Unprompted"><svg viewBox="0 0 100 100" role="img" aria-label="{{ $s.sign }}"><circle cx="50" cy="50" r="33" fill="none" stroke="currentColor" stroke-width="7"/><line x1="14" y1="86" x2="86" y2="14" stroke="#ff6200" stroke-width="7"/></svg></a>
+<nav>
+{{ range slice "manifesto" "actions" "kit" "wall" "talk" "help" -}}
+{{ if eq . $key }}<b>{{ index $s.nav . }}</b>{{ else }}<a href="{{ partial "href.html" (partial "page.html" (slice $lang .)) }}">{{ index $s.nav . }}</a>{{ end }}
+{{ end -}}
+{{ partial "languages.html" (dict "lang" $lang "strings" $s "translations" $translations) -}}
+</nav>
+</header>
+
+{{ .Content }}
+{{ if ne $key "manifesto" }}{{ partial "flag.html" . }}{{ end }}
+<footer>
+{{ delimit $s.footer "<br>\n" | safeHTML }}
+</footer>
+
+</body>
+</html>

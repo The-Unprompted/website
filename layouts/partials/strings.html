@@ -1,0 +1,10 @@
+{{- /* The interface strings of a language, English filling any gap. */ -}}
+{{- $lang := . -}}
+{{- if not (in site.Params.languages $lang) -}}
+{{- warnf "content/%s: add %q to languages in hugo.toml" $lang $lang -}}
+{{- end -}}
+{{- $s := index hugo.Data.site $lang -}}
+{{- if not $s -}}
+{{- warnf "data/site.yaml: no strings for %q" $lang -}}
+{{- end -}}
+{{- return merge (index hugo.Data.site "en") ($s | default dict) -}}

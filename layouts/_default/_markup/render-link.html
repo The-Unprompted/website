@@ -1,0 +1,2 @@
+<a href="{{ .Destination | safeURL }}"{{ if hasPrefix .Destination "http" }} rel="{{ if in .Destination "reddit.com" }}nofollow {{ end }}noopener"{{ end }}>{{ .Text }}</a>
+{{- /**/ -}}

@@ -1,0 +1,2 @@
+<li{{ with .Get "id" }} id="{{ . }}"{{ end }}><strong>{{ .Get "title" }}</strong>
+{{ .Inner | .Page.RenderString (dict "display" "block") }}</li>
