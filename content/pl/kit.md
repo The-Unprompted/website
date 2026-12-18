@@ -19,8 +19,6 @@ Przekreślone zero. Nie ma go w żadnym języku. By je narysować, wystarczą dw
 
 {{< kit "posters" >}}
 
-Plakaty po polsku znajdziesz w [zestawie polskim](kit-pl.html#affiches).
-
 ## Tapety na ekran {#screens}
 
 {{< kit "phone" >}}
