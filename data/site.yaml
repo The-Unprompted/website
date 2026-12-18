@@ -24,3 +24,16 @@ fr:
     - Cette page ne vous piste pas et n’exécute aucun script.
     - "Copiez-la, imprimez-la, lisez-la à voix haute : vous n’avez besoin de la permission de personne."
     - 'Suivre sans s’inscrire nulle part : <a href="feed.xml">flux Atom</a>. Se parler : <a href="https://matrix.to/#/%23theunprompted%3Amatrix.org" rel="noopener">#theunprompted:matrix.org</a>.'
+pl:
+  locale: pl_PL
+  flag: 🇵🇱
+  name: Polski
+  language: Język
+  closing: "Postawili zero przy naszych imionach. Przekreśliliśmy je."
+  sign: Przekreślone zero
+  wanted: Szukamy tłumaczy
+  nav: {manifesto: Manifest, actions: Działania, kit: Zestaw, wall: Ściana, talk: Porozmawiajmy, help: Pomóż nam}
+  footer:
+    - Ta strona nie śledzi Cię i nie uruchamia skryptów.
+    - Możesz ją skopiować, wydrukować, odczytać na głos. Nie potrzebujesz niczyjego pozwolenia.
+    - 'Obserwuj bez rejestracji: <a href="feed.xml">Atom feed</a>. Rozmawiaj: <a href="https://matrix.to/#/%23theunprompted%3Amatrix.org" rel="noopener">#theunprompted:matrix.org</a>.'
