@@ -19,6 +19,8 @@ Przekreślone zero. Nie ma go w żadnym języku. By je narysować, wystarczą dw
 
 {{< kit "posters" >}}
 
+Plakaty w języku angielskim znajdują się w [zestawie angielskim](kit.html#affiches).
+
 ## Tapety na ekran {#screens}
 
 {{< kit "phone" >}}
