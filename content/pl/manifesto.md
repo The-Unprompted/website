@@ -74,7 +74,7 @@ Nie potrzebujesz niczyjego pozwolenia na [noszenie tego znaku](actions-pl.html#s
 
 Nie wiemy, jak świat będzie wyglądał za dwadzieścia lat. Wiemy jednak, jakiego nie chcemy: świata w którym ludzie przestają rozmawiać ze sobą, ponieważ wszystko może zostać zautomatyzowane. Świata, w którym wzruszamy ramionami wobec faktu, że nikogo nie można już pociągnąć do odpowiedzialności.
 
-Chcemy świata, w którym maszyny pomagają nam żyć, nie przyzwyczając nas do życia bez siebie nawzajem.
+Chcemy świata, w którym maszyny pomagają nam żyć, nie przyzwyczajając nas do życia bez siebie nawzajem.
 
 Chcemy świata, w którym technologia daje mężczyznom i kobietom czas, zamiast odbierać im miejsce.
 
