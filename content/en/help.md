@@ -7,7 +7,7 @@ priority: "0.8"
 
 # Help us
 
-Right now we need translators. The site exists in English and French, and most people read neither.
+Right now we need translators. The site exists in English, French and Polish, and most people read none of them.
 
 ## Translate
 

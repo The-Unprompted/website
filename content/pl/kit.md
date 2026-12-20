@@ -19,7 +19,7 @@ Przekreślone zero. Nie ma go w żadnym języku. By je narysować, wystarczą dw
 
 {{< kit "posters" >}}
 
-Plakaty w języku angielskim znajdują się w [zestawie angielskim](kit.html#affiches).
+Plakaty w języku francuskim znajdują się w [zestawie francuskim](kit-fr.html#affiches).
 
 ## Tapety na ekran {#screens}
 

@@ -7,7 +7,7 @@ priority: "0.8"
 
 # Nous aider
 
-En ce moment, nous cherchons des traducteurs et des traductrices. Le site existe en français et en anglais et nous avons besoin de vous pour étendre le message.
+En ce moment, nous cherchons des traducteurs et des traductrices. Le site existe en français, en anglais et en polonais, et nous avons besoin de vous pour étendre le message.
 
 ## Traduire
 
